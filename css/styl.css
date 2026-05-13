@@ -1,0 +1,45 @@
+body { font-family: sans-serif; line-height: 1.6; padding: 20px; background: #f9f9f9; }
+.main-logo { width: 80px; }
+.inventor-card { 
+    background: white; 
+    padding: 20px; 
+    margin: 20px 0; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+}
+    @media (max-width: 600px) {
+    body {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
+.inventor-img { 
+    max-width: 100%; 
+    height: auto; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    transition: transform 0.3s;
+}
+.inventor-img:hover { transform: scale(1.05); }
+h1, h2 { color: #2c3e50; }
+.main-logo {
+    width: 500px;
+}
+/* Светлая тема по умолчанию */
+body {
+    background-color: #ffffff;
+    color: #333;
+    transition: 0.3s;
+}
+
+/* Темная тема */
+body.dark-theme {
+    background-color: #222;
+    color: #f4f4f4;
+}
+
+/* Стили для кнопок */
+#theme-toggle {
+    cursor: pointer;
+    padding: 5px 10px;
+}
